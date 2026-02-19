@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+   background: #000;
+   color: #fff;
+   padding: 20px;
+   border-radius: 12px;
+   width: 260px;
+   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.cookie-banner button {
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    background: #fff;
+    color: #000;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.cookie-banner button:hover {
+    background: #f2f2f2;
+}
+
+.hidden {
+    display: none;
+}
